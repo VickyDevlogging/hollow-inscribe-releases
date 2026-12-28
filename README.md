@@ -1,6 +1,6 @@
 # Hollow Inscribe Releases
 
-This is the official releases-only distribution repository for **Hollow Inscribe**, the desktop launcher for the Mosswood Gaming app suite.
+This is the official releases-only distribution repository for **Hollow Inscribe**, the desktop launcher for the Hollow Inscribe app suite.
 
 Download the latest Windows x64 launcher from the [latest release](https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/latest). Individual app installers and portable apps are available on the [Releases page](https://github.com/VickyDevlogging/hollow-inscribe-releases/releases).
 
