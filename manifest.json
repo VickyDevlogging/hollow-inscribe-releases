@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T23:13:23Z",
+  "updated_at": "2026-12-28T23:51:41Z",
   "launcher": {
     "name": "Hollow Inscribe",
     "version": "0.2.1",
@@ -22,7 +22,17 @@
       "filename": "LocalConvert-Setup.exe",
       "download_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/localconvert-v1.2.0/LocalConvert-Setup.exe",
       "size_bytes": 126351792,
-      "sha256": "d74ce17a1eb97bc30a3756f39484dfd0c6ebcdc318efcba98785e5366a89f93f"
+      "sha256": "d74ce17a1eb97bc30a3756f39484dfd0c6ebcdc318efcba98785e5366a89f93f",
+      "android": {
+        "version": "1.0.0",
+        "package_id": "com.hollowinscribe.localconvert",
+        "arch": "arm64-v8a",
+        "min_sdk": 24,
+        "filename": "LocalConvert-Android.apk",
+        "download_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/localconvert-android-v1.0.0/LocalConvert-Android.apk",
+        "size_bytes": 72763927,
+        "sha256": "1a57e54fda372f1c691a8014322b7b7bc5c5fd492dadf186e692356e525605a0"
+      }
     },
     {
       "id": "site-studio",
