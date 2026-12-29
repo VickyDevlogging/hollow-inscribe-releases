@@ -40,14 +40,16 @@
       "name": "Site Studio",
       "publisher": "Hollow Inscribe",
       "category": "Web & Design",
-      "version": "0.2.0",
+      "version": "0.2.3",
       "accent": "#10B981",
       "description": "Offline-first South African trade website builder with 15 templates, live browser preview, and 1-click ZIP export.",
       "install_type": "portable_exe",
       "filename": "SiteStudio-Windows-x64.exe",
       "download_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/site-studio-v0.2.0/SiteStudio-Windows-x64.exe",
-      "size_bytes": 10447360,
-      "sha256": "0c2b212423bb1f7ed4357d9900a6ea3e56b74f5626b0fa009b61ecb097d51146"
+      "size_bytes": 10611200,
+      "sha256": "fcfa04c4e126b967360472527ad6e2865684dbc8e38515a5cf14c8baf86db9c9",
+      "url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/site-studio-v0.2.3/SiteStudio-Windows-x64.exe",
+      "icon_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/brand-icons-v1/sitestudio-256.png"
     }
   ]
 }
