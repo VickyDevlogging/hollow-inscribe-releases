@@ -1,13 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T23:51:41Z",
+  "updated_at": "2026-12-29T08:22:52Z",
   "launcher": {
     "name": "Hollow Inscribe",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "download_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/latest/download/HollowInscribe-Windows-x64.exe",
     "filename": "HollowInscribe-Windows-x64.exe",
-    "size_bytes": 7763968,
-    "sha256": "b06d2a87edc458119e4feb0b816b049b6432f26c34bcf4fc8a4427b8517425ca"
+    "size_bytes": 8094720,
+    "sha256": "1d4e0772e3821d199e97a69aaa12a2c709f96d421ea314fc14c39525581eef31",
+    "icon_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/brand-icons-v1/hollow-inscribe-launcher-256.png"
   },
   "apps": [
     {
