@@ -16,14 +16,14 @@
       "name": "LocalConvert",
       "publisher": "Hollow Inscribe",
       "category": "Utilities & Media",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "accent": "#3B82F6",
       "description": "Offline file converter, PDF toolkit, DVD / VIDEO_TS remuxer, and HandBrake-style video transcoder.",
       "install_type": "inno_installer",
       "filename": "LocalConvert-Setup.exe",
-      "download_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/localconvert-v1.2.0/LocalConvert-Setup.exe",
-      "size_bytes": 126351792,
-      "sha256": "d74ce17a1eb97bc30a3756f39484dfd0c6ebcdc318efcba98785e5366a89f93f",
+      "download_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/localconvert-v1.2.1/LocalConvert-Setup.exe",
+      "size_bytes": 129702844,
+      "sha256": "0155f10a3dc3bf7337b6f370b207614e01e8f3a54dbb1c28c5d0d85d636079de",
       "android": {
         "version": "1.0.3",
         "package_id": "com.hollowinscribe.localconvert",
@@ -34,7 +34,8 @@
         "size_bytes": 74148660,
         "sha256": "e228e3d6d132da760f2b7fd6940d8c083b3cd6fc5f8350ac6022862b089d8035",
         "url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/localconvert-android-v1.0.3/LocalConvert-Android.apk"
-      }
+      },
+      "icon_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/brand-icons-v1/localconvert-256.png"
     },
     {
       "id": "site-studio",
