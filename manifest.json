@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T08:22:52Z",
+  "updated_at": "2026-12-29T15:35:32Z",
   "launcher": {
     "name": "Hollow Inscribe",
     "version": "0.2.2",
@@ -30,10 +30,9 @@
         "arch": "arm64-v8a",
         "min_sdk": 24,
         "filename": "LocalConvert-Android.apk",
-        "download_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/localconvert-android-v1.0.0/LocalConvert-Android.apk",
+        "download_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/localconvert-android-v1.0.3/LocalConvert-Android.apk",
         "size_bytes": 74148660,
-        "sha256": "e228e3d6d132da760f2b7fd6940d8c083b3cd6fc5f8350ac6022862b089d8035",
-        "url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/localconvert-android-v1.0.3/LocalConvert-Android.apk"
+        "sha256": "e228e3d6d132da760f2b7fd6940d8c083b3cd6fc5f8350ac6022862b089d8035"
       },
       "icon_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/brand-icons-v1/localconvert-256.png"
     },
@@ -47,10 +46,9 @@
       "description": "Offline-first South African trade website builder with 15 templates, live browser preview, and 1-click ZIP export.",
       "install_type": "portable_exe",
       "filename": "SiteStudio-Windows-x64.exe",
-      "download_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/site-studio-v0.2.0/SiteStudio-Windows-x64.exe",
+      "download_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/site-studio-v0.2.3/SiteStudio-Windows-x64.exe",
       "size_bytes": 10611200,
       "sha256": "fcfa04c4e126b967360472527ad6e2865684dbc8e38515a5cf14c8baf86db9c9",
-      "url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/site-studio-v0.2.3/SiteStudio-Windows-x64.exe",
       "icon_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/brand-icons-v1/sitestudio-256.png"
     }
   ]
