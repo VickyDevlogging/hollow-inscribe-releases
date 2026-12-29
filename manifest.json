@@ -24,15 +24,15 @@
       "size_bytes": 126351792,
       "sha256": "d74ce17a1eb97bc30a3756f39484dfd0c6ebcdc318efcba98785e5366a89f93f",
       "android": {
-        "version": "1.0.1",
+        "version": "1.0.2",
         "package_id": "com.hollowinscribe.localconvert",
         "arch": "arm64-v8a",
         "min_sdk": 24,
         "filename": "LocalConvert-Android.apk",
         "download_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/localconvert-android-v1.0.0/LocalConvert-Android.apk",
-        "size_bytes": 72764935,
-        "sha256": "f54973a740bfdea09f32b6d889efb3d72a4f1b791efd932f0ac1f5cad4a788c4",
-        "url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/localconvert-android-v1.0.1/LocalConvert-Android.apk"
+        "size_bytes": 72896239,
+        "sha256": "701b62fbfbc4c9a72512d6029dc2935609f58833bbb8f2df15f4a0251f93ab12",
+        "url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/localconvert-android-v1.0.2/LocalConvert-Android.apk"
       }
     },
     {
