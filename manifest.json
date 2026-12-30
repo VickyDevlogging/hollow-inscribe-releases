@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T15:35:32Z",
+  "updated_at": "2026-12-30T01:11:33Z",
   "launcher": {
     "name": "Hollow Inscribe",
     "version": "0.2.2",
@@ -50,6 +50,21 @@
       "size_bytes": 10611200,
       "sha256": "fcfa04c4e126b967360472527ad6e2865684dbc8e38515a5cf14c8baf86db9c9",
       "icon_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/brand-icons-v1/sitestudio-256.png"
+    },
+    {
+      "id": "hollow-roots",
+      "name": "Hollow Roots",
+      "publisher": "Hollow Inscribe",
+      "category": "Games",
+      "version": "0.2.4",
+      "accent": "#C2410C",
+      "description": "Your own SteamOS-style game launcher: finds every game on your PC (Steam, Epic, Amazon, EA, GOG, Ubisoft, Battle.net, itch, Xbox, plus any game folder like C:\\Games) and emulators, and launches them from one place with full controller support.",
+      "install_type": "portable_exe",
+      "filename": "HollowRoots.exe",
+      "download_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/hollow-roots-v0.2.4/HollowRoots.exe",
+      "size_bytes": 12326912,
+      "sha256": "fc5930733f5a0e2dfeedd6050c13d72196eb151df5e9c950ae8759a89fef53cd",
+      "icon_url": "https://github.com/VickyDevlogging/hollow-inscribe-releases/releases/download/brand-icons-v1/hollow-roots-256.png"
     }
   ]
 }
